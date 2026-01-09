@@ -1,0 +1,6 @@
+{
+  "appId": "com.bloodshoop.app",
+  "appName": "Blood Shoop",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

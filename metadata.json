@@ -1,0 +1,8 @@
+
+{
+  "name": "Blood Shoop",
+  "description": "A professional e-commerce application with user and admin roles, manual order approval workflow, and high-quality product galleries.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
